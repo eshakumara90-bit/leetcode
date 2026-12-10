@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/eshakumara90-bit/leetcode/tree/master/0014-longest-common-prefix) |
 | [1202-smallest-string-with-swaps](https://github.com/eshakumara90-bit/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/eshakumara90-bit/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/eshakumara90-bit/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/eshakumara90-bit/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -62,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/eshakumara90-bit/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/eshakumara90-bit/leetcode/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
